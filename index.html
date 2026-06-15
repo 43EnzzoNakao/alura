@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumô: A Tradição dos Gigantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">相撲 (Sumô)</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#regras">Regras</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>A Arte do Sumô</h1>
+            <p>Descubra a força, a tradição e o respeito por trás do esporte mais sagrado do Japão.</p>
+            <a href="#historia" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="historia" class="content-section">
+        <h2>Origem e Tradição</h2>
+        <div class="historia-container">
+            <p>O Sumô não é apenas um esporte de combate; é um ritual xintoísta com mais de 1.500 anos de história. Originalmente, as lutas eram performances para entreter os deuses (*Kami*) em troca de boas colheitas. Cada movimento, desde a purificação do ringue com sal até a vestimenta dos lutadores (*Rikishi*), carrega um significado espiritual profundo.</p>
+        </div>
+    </section>
+
+    <section id="galeria" class="galeria-section">
+        <h2>O Mundo do Sumô</h2>
+        <div class="grid-galeria">
+            <div class="foto-card">
+                <img src="https://images.unsplash.com/photo-1628157582853-a796fa650a6a?q=80&w=600&auto=format&fit=crop" alt="Lutadores de Sumô se encarando">
+                <p>O Encaro (Shikiri)</p>
+            </div>
+            <div class="foto-card">
+                <img src="https://images.unsplash.com/photo-1504961595110-6c929a738bf6?q=80&w=600&auto=format&fit=crop" alt="Estátua ou representação de Sumô">
+                <p>O Ringue Sagrado (Dohyo)</p>
+            </div>
+            <div class="foto-card">
+                <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=600&auto=format&fit=crop" alt="Cultura japonesa tradicional">
+                <p>Tradição Milenar</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="regras" class="regras-section">
+        <h2>Como se vence uma luta?</h2>
+        <p>Clique nos botões abaixo para entender as regras básicas de um combate.</p>
+        
+        <div class="botoes-regras">
+            <button onclick="mostrarRegra('fora')">Fora do Ringue</button>
+            <button onclick="mostrarRegra('chao')">Toque no Chão</button>
+            <button onclick="mostrarRegra('proibido')">Golpes Proibidos</button>
+        </div>
+
+        <div id="painel-regra" class="painel-regra">
+            <p>Selecione uma regra acima para ver os detalhes.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - O Mundo do Sumô. Feito com respeito à tradição.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
